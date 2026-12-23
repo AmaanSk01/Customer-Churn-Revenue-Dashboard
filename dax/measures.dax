@@ -1,0 +1,42 @@
+// Customer churn & revenue DAX measures
+// Author: Amaan Shaikh | Portfolio/demo project
+// Data: synthetic telecom demo data only (6,000 simulated customers).
+// Table assumed: Customers
+
+Total Customers = COUNTROWS ( Customers )
+
+Churned Customers =
+CALCULATE ( COUNTROWS ( Customers ), Customers[churned] = 1 )
+
+Retained Customers = [Total Customers] - [Churned Customers]
+Churn Rate = DIVIDE ( [Churned Customers], [Total Customers] )
+Retention Rate = 1 - [Churn Rate]
+
+Monthly Revenue = SUM ( Customers[monthly_charges] )
+Average Monthly Charge = AVERAGE ( Customers[monthly_charges] )
+Average Tenure Months = AVERAGE ( Customers[tenure_months] )
+
+Revenue at Risk =
+CALCULATE (
+    SUM ( Customers[monthly_charges] ),
+    Customers[churned] = 1
+)
+
+Revenue at Risk % = DIVIDE ( [Revenue at Risk], [Monthly Revenue] )
+
+High-Risk Customers =
+CALCULATE (
+    COUNTROWS ( Customers ),
+    Customers[churn_risk_score] >= 70,
+    Customers[churned] = 0
+)
+
+// Demo retention simulator: 'Churn Reduction' is a what-if parameter.
+// Scenario outputs depend on assumptions entered; not a forecast.
+Simulated Churn Rate =
+VAR Reduction = SELECTEDVALUE ( 'Churn Reduction'[Reduction %], 0 )
+RETURN [Churn Rate] * ( 1 - Reduction )
+
+Simulated Revenue Protected =
+VAR Reduction = SELECTEDVALUE ( 'Churn Reduction'[Reduction %], 0 )
+RETURN [Revenue at Risk] * Reduction
