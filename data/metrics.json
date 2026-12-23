@@ -1,0 +1,207 @@
+{
+  "total_customers": 6000,
+  "churned_customers": 1752,
+  "active_customers": 4248,
+  "churn_rate_pct": 29.2,
+  "avg_monthly_revenue_per_customer": 668.0,
+  "active_monthly_revenue": 2921979.0,
+  "monthly_revenue_lost": 1085948.0,
+  "annual_revenue_lost": 13031376.0,
+  "high_risk_customers": 841,
+  "revenue_at_risk_monthly": 438923.0,
+  "model_scores": {
+    "Logistic Regression": {
+      "accuracy": 0.7147,
+      "precision": 0.5078,
+      "recall": 0.7443,
+      "roc_auc": 0.7933
+    },
+    "Random Forest": {
+      "accuracy": 0.7547,
+      "precision": 0.5788,
+      "recall": 0.5868,
+      "roc_auc": 0.7825
+    }
+  },
+  "top_factors": [
+    {
+      "factor": "Data usage",
+      "importance": 0.2679
+    },
+    {
+      "factor": "Tenure (months)",
+      "importance": 0.1786
+    },
+    {
+      "factor": "Monthly charge",
+      "importance": 0.0963
+    },
+    {
+      "factor": "Call minutes",
+      "importance": 0.0756
+    },
+    {
+      "factor": "Month-to-month contract",
+      "importance": 0.0685
+    },
+    {
+      "factor": "Support calls",
+      "importance": 0.0671
+    }
+  ],
+  "churn_by_plan": [
+    {
+      "plan": "Basic",
+      "customers": 2016,
+      "churn_rate": 34.13,
+      "monthly_revenue": 605102.0
+    },
+    {
+      "plan": "Standard",
+      "customers": 2191,
+      "churn_rate": 30.53,
+      "monthly_revenue": 1312859.0
+    },
+    {
+      "plan": "Premium",
+      "customers": 1199,
+      "churn_rate": 23.44,
+      "monthly_revenue": 1196112.0
+    },
+    {
+      "plan": "Family",
+      "customers": 594,
+      "churn_rate": 19.19,
+      "monthly_revenue": 893854.0
+    }
+  ],
+  "churn_by_city": [
+    {
+      "city": "Pune",
+      "customers": 728,
+      "churn_rate": 31.87
+    },
+    {
+      "city": "Kolkata",
+      "customers": 415,
+      "churn_rate": 30.84
+    },
+    {
+      "city": "Bengaluru",
+      "customers": 1016,
+      "churn_rate": 30.12
+    },
+    {
+      "city": "Mumbai",
+      "customers": 1241,
+      "churn_rate": 29.41
+    },
+    {
+      "city": "Chennai",
+      "customers": 544,
+      "churn_rate": 28.68
+    },
+    {
+      "city": "Delhi",
+      "customers": 1088,
+      "churn_rate": 27.94
+    },
+    {
+      "city": "Hyderabad",
+      "customers": 634,
+      "churn_rate": 27.6
+    },
+    {
+      "city": "Ahmedabad",
+      "customers": 334,
+      "churn_rate": 25.75
+    }
+  ],
+  "churn_reasons_pct": {
+    "High price": 33.6,
+    "Better competitor offer": 33.4,
+    "Poor service quality": 13.9,
+    "Moved to another city": 7.5,
+    "Frequent support issues": 6.7,
+    "Payment issues": 4.2,
+    "Low usage - plan not needed": 0.8
+  },
+  "churn_by_contract": {
+    "1 Year": 23.45,
+    "2 Year": 14.67,
+    "Month-to-Month": 37.48
+  },
+  "churn_by_tenure": {
+    "0-6 months": 43.01,
+    "7-12 months": 41.47,
+    "13-24 months": 32.21,
+    "24+ months": 18.74
+  },
+  "risk_segments": [
+    {
+      "risk_segment": "Low risk",
+      "customers": 1553,
+      "monthly_revenue": 1191138.0
+    },
+    {
+      "risk_segment": "Medium risk",
+      "customers": 1854,
+      "monthly_revenue": 1291918.0
+    },
+    {
+      "risk_segment": "High risk",
+      "customers": 841,
+      "monthly_revenue": 438923.0
+    }
+  ],
+  "revenue_trend": [
+    {
+      "month": "2026-01",
+      "revenue": 3148386.0
+    },
+    {
+      "month": "2026-02",
+      "revenue": 3133036.0
+    },
+    {
+      "month": "2026-03",
+      "revenue": 3135265.0
+    },
+    {
+      "month": "2026-04",
+      "revenue": 3142569.0
+    },
+    {
+      "month": "2026-05",
+      "revenue": 3146030.0
+    },
+    {
+      "month": "2026-06",
+      "revenue": 3137014.0
+    },
+    {
+      "month": "2026-07",
+      "revenue": 3140861.0
+    },
+    {
+      "month": "2026-08",
+      "revenue": 3125731.0
+    },
+    {
+      "month": "2026-09",
+      "revenue": 3098193.0
+    },
+    {
+      "month": "2026-10",
+      "revenue": 3087340.0
+    },
+    {
+      "month": "2026-11",
+      "revenue": 3012333.0
+    },
+    {
+      "month": "2026-12",
+      "revenue": 2923181.0
+    }
+  ]
+}
