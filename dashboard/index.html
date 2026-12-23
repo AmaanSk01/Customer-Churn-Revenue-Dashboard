@@ -9,7 +9,7 @@ body{font-family:Arial,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
 main{max-width:900px;margin:auto;padding:32px 24px}
 .badge{background:#f59e0b;color:#111827;padding:4px 10px;border-radius:999px;font-weight:700}
 .card{background:#1e293b;border-radius:14px;padding:22px;margin:18px 0}
-a{color:#38bdf8;font-weight:700}
+a{color:#38bdf8;font-weight:700}img{max-width:100%;border-radius:10px}
 </style>
 </head>
 <body>
@@ -18,18 +18,19 @@ a{color:#38bdf8;font-weight:700}
 <h1>Customer Churn &amp; Revenue Dashboard</h1>
 <p>Portfolio project by Amaan Shaikh using synthetic telecom demo data (6,000 simulated customers). This is not real customer or employer data, and no real churn or revenue outcomes are claimed.</p>
 <section class="card">
-<h2>Open the dashboard</h2>
-<p><a href="customer_churn_revenue_dashboard.html">Launch the customer churn and revenue dashboard</a></p>
-<p>The dashboard explores churn by contract, tenure, service and payment method, revenue at risk, and retention scenarios on the synthetic dataset.</p>
+<h2>Dashboard preview</h2>
+<img src="churn_dashboard.png" alt="Customer churn and revenue dashboard preview based on synthetic demo data">
+<p><a href="churn_dashboard.pdf">Open the dashboard PDF</a> · <a href="churn_dashboard.xlsx">Download the Excel dashboard</a></p>
+<p>The dashboard explores churn by contract, tenure, service and payment method, and revenue at risk on the synthetic dataset.</p>
 </section>
 <section class="card">
 <h2>Repository guide</h2>
 <ul>
-<li><strong>dashboard/</strong> — interactive HTML dashboard</li>
+<li><strong>dashboard/</strong> — dashboard image, PDF, Excel file and this index page</li>
 <li><strong>sql/</strong> — churn and revenue analysis queries</li>
 <li><strong>python/</strong> — data generation and analysis scripts</li>
 <li><strong>dax/</strong> — Power BI measures</li>
-<li><strong>data/</strong> and <strong>docs/</strong> — synthetic data notes and documentation</li>
+<li><strong>data/</strong>, <strong>docs/</strong> and <strong>report/</strong> — synthetic data, documentation and report files</li>
 </ul>
 </section>
 </main>
